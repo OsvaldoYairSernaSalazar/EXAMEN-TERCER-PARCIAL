@@ -1,0 +1,8 @@
+services:
+  mongo-recetas:
+    image: mongo:7.0
+    container_name: mongo-recetas
+    ports:
+      - "27017:27017"
+    volumes:
+      - ./:/scripts:ro
